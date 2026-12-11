@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7a8c8">
+  <title>PeduliMayi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-paw">🐾</div>
+        <div><h1>PeduliMayi</h1><p>Harus dilindungi karena imut, takut diculik</p></div>
+      </div>
+      <nav class="side-nav" aria-label="Navigasi utama">
+        <button class="nav-link active" data-page="home"><span>⌂</span> Beranda</button>
+        <button class="nav-link" data-page="scan"><span>▦</span> Scan QR</button>
+        <button class="nav-link" data-page="profile"><span>♡</span> Profil</button>
+        <button class="nav-link" data-page="history"><span>◷</span> Riwayat</button>
+        <button class="nav-link" data-page="notifications"><span>♧</span> Notifikasi <i class="dot"></i></button>
+      </nav>
+      <div class="sidebar-cat">🐱<small>Jaga Mayi,<br>jaga hatimu ♡</small></div>
+      <div class="side-foot">Aplikasi khusus • dibuat oleh Luther</div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="top-brand"><span>🐾</span> Aplikasi pemantauan perlindungan mayi</div>
+        <button class="bell" data-page="notifications" aria-label="Notifikasi">♧<b>1</b></button>
+      </header>
+
+      <section class="page active" id="page-home">
+        <div class="welcome">
+          <div><h2>Selamat datang, pemilik Mayi! ♡</h2><p>Periksa kabar mayi hari ini~</p></div>
+          <div class="welcome-cat" aria-hidden="true">🐈</div>
+        </div>
+
+        
+<div class="main-grid">
+
+    <article class="card profile-card">
+
+        <div class="mayi-photo">
+            <img
+                src="https://i.pinimg.com/1200x/08/20/47/082047a304e4fb161b9ff88a5e741b3c.jpg"
+                alt="Foto Mayi"
+                class="mayi-image"
+            >
+        </div>
+
+        <div class="profile-info">
+            <h2>MAYI <span>♡</span></h2>
+
+            <span class="status-pill">
+                <i></i> Mayi Aktif
+            </span>
+
+            <p class="quote">
+                “Si kucing yang selalu bikin aku senyum ♡”
+            </p>
+
+            <div class="stats">
+                <div>
+                    <b>💗</b>
+                    <span>Status pendekatan
+                        <strong>Dalam proses</strong>
+                    </span>
+                </div>
+
+                <div>
+                    <b>🐾</b>
+                    <span>Tingkat kelucuan
+                        <strong>Sangat tinggi</strong>
+                    </span>
+                </div>
+
+                <div>
+                    <b>📅</b>
+                    <span>Terakhir interaksi
+                        <strong>Hari ini*</strong>
+                    </span>
+                </div>
+
+                <div>
+                    <b>☺</b>
+                    <span>Status hati
+                        <strong>Belum diketahui</strong>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+    </article>
+
+    <article class="card qr-card">
+        <h3>▦ &nbsp; QR Code Mayi</h3>
+
+        <a class="qr-link"
+           href="https://t.me/Txaesan"
+           target="_blank"
+           rel="noopener">
+
+            <img
+                class="qr-image"
+                alt="QR Code menuju Telegram Mayi"
+                src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=https%3A%2F%2Ft.me%2FTxaesan"
+            >
+        </a>
+
+        <p>Scan untuk membuka<br>Telegram Mayi!</p>
+
+        <button class="pink-button" id="openTelegram">
+            Buka Telegram Mayi ↗
+        </button>
+
+        <div class="qr-cat">🐈</div>
+    </article>
+
+</div>
+
+
+        <div class="lower-grid">
+          <article class="card mini-card">
+            <h3>🛡️ Vaksin Cinta</h3><span class="mini-tag">Aktif</span>
+            <p>Dosis yang perlu diberikan:</p>
+            <ul class="dose-list"><li>✓ &nbsp; 100x Ciuman</li><li>✓ &nbsp; 100x pelukan</li><li>✓ &nbsp; Puja Puji Paras Mayi</li></ul>
+            <button class="pink-button full" data-modal="vaccine">Lihat Jadwal ›</button>
+          </article>
+          <article class="card mini-card risk-card">
+            <h3>⚠️ Status Risiko</h3>
+            <div class="risk-content"><div class="ring"><strong>98%</strong><small>Jatuh Cinta</small></div><p>Risiko kamu sangat tinggi terhadap Mayi!<br><small>Tetap semangat, ya! ♡</small></p></div>
+          </article>
+          <article class="card mini-card history-preview">
+            <h3>◷ Riwayat Bersama <button class="text-button" data-page="history">Lihat Semua ›</button></h3>
+            <div class="timeline"><p><b>Hari ini</b><br>Chat manis ♡</p><p><b>Kemarin</b><br>Juga chattan</p><p><b>2 hari lalu</b><br>Chattan sebentar, jadi kangen</p></div>
+          </article>
+        </div>
+        <button class="notice-banner" data-page="notifications"><span>📣</span><span><b>Notifikasi Terbaru!</b><small>Mayi terdeteksi sedang bertingkah seperti kucing 🐾</small></span><strong>Lihat Detail ›</strong></button>
+      </section>
+
+      <section class="page" id="page-scan">
+        <div class="page-heading"><h2>Scan QR Mayi 🐾</h2><p>Identitas digital mayi.</p></div>
+        <article class="card scan-panel">
+          <img class="qr-image large-qr" alt="QR Code Telegram Mayi" src="https://api.qrserver.com/v1/create-qr-code/?size=280x280&data=https%3A%2F%2Ft.me%2FTxaesan">
+          <h3>Mayi • @Txaesan</h3>
+          <p>Pindai QR ini menggunakan kamera HP untuk membuka profil Telegram Mayi.</p>
+          <button class="pink-button" id="openTelegram2">Buka akun Telegram ↗</button>
+          <button class="outline-button" id="copyLink">Salin tautan Telegram</button>
+          <small id="copyFeedback" aria-live="polite"></small>
+        </article>
+      </section>
+
+      <section class="page" id="page-profile">
+        <div class="page-heading"><h2>Profil Mayi ♡</h2><p>Kartu identitas si gemes.</p></div>
+        <article class="card details-card">
+          <div class="big-avatar">
+    <img
+        src="https://i.pinimg.com/736x/cd/d4/7f/cdd47feb6990460a437876dc8cdd1821.jpg"
+        alt="Foto Profil Mayi"
+        class="profile-image"
+    >
+</div><h2>MAYI</h2><span class="status-pill"><i></i> Aktif</span>
+          <div class="detail-list"><div><span>Username Telegram</span><b>@Txaesan</b></div><div><span>Status hubungan</span><b>Besok menikah</b></div><div><span>Kepribadian terdeteksi</span><b>Mirip kucing 🐾</b></div><div><span>Tingkat kelucuan</span><b>Di luar batas</b></div><div><span>Status hati</span><b>Belum diketahui</b></div></div>
+          <button class="pink-button" id="profileTelegram">Kunjungi Telegram Mayi ↗</button>
+        </article>
+      </section>
+
+      <section class="page" id="page-history">
+        <div class="page-heading"><h2>Riwayat Bersama 💌</h2><p>Arsip momen kecil yang bikin senyum-senyum sendiri.</p></div>
+        <article class="card history-list">
+          <div class="history-item"><span>💗</span><div><b>Hari ini</b><p>Chat manis — tercatat dalam kenangan.</p></div><em>Terbaru</em></div>
+          <div class="history-item"><span>🐾</span><div><b>Kemarin</b><p>Juga chattan.</p></div></div>
+          <div class="history-item"><span>💬</span><div><b>2 hari lalu</b><p>Chattan sebentar, jadi kangen</p></div></div>
+          
+        </article>
+      </section>
+
+      <section class="page" id="page-notifications">
+        <div class="page-heading"><h2>Notifikasi 🔔</h2><p>Informasi terbaru dari pusat pemantauan Mayi.</p></div>
+        <article class="card notification-list">
+          <div class="notification-item"><span>🐱</span><div><b>Mayi terdeteksi sedang bertingkah seperti kucing</b><p>Mohon tetap tenang. Tingkat gemas berada di atas normal.</p><small>Baru saja</small></div></div>
+          <div class="notification-item"><span>💗</span><div><b>Dosis kasih sayang perlu diperbarui</b><p>Jangan lupa kirim perhatian secukupnya hari ini.</p><small>Hari ini</small></div></div>
+          <div class="notification-item"><span>📢</span><div><b>Status masih aktif</b><p>Pemantauan berjalan dengan penuh harapan.</p><small>Kemarin</small></div></div>
+        </article>
+      </section>
+
+      <footer>PeduliMayi © 2026 • Dibuat khusus untuk Mayi imut sedunia 💗</footer>
+    </main>
+  </div>
+
+  <nav class="mobile-nav">
+    <button class="nav-link active" data-page="home"><span>⌂</span>Beranda</button>
+    <button class="nav-link" data-page="scan"><span>▦</span>Scan</button>
+    <button class="nav-link" data-page="profile"><span>♡</span>Profil</button>
+    <button class="nav-link" data-page="history"><span>◷</span>Riwayat</button>
+  </nav>
+
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <div class="modal card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Tutup">×</button>
+      <div class="modal-emoji">💉</div><h2 id="modalTitle">Jadwal Vaksin Cinta</h2>
+      <p>Rekomendasi dosis harian untuk menjaga hubungan tetap hangat:</p>
+      <ul><li>Harus selalu dicium</li><li>Dipeluk terus karena gemes banget</li><li>Mayi cantik banget, deserve dipuja puji</li></ul>
+      <button class="pink-button full" id="doneModal">Siap, laksanakan ♡</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
